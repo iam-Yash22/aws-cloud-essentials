@@ -46,7 +46,7 @@ aws-cloud-essentials/
 | 01 | AWS Account Setup | ✅ |
 | 02 | Create a Virtual Private Cloud (VPC) | ✅ |
 | 03 | Manage VPC traffic flow and security groups | ✅ |
-| 03 | Create and Manage a Private Subnet along with it's connectivity  | ✅ |
+| 04 | Create and Manage a Private Subnet along with it's connectivity  | ✅ |
 
 
 ---
